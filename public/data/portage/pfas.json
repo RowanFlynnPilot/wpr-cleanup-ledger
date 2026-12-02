@@ -10,7 +10,7 @@
    "pws_id": "75001278"
   }
  ],
- "last_pfas_pull": "2026-11-26T19:45:41+00:00",
+ "last_pfas_pull": "2026-12-02T08:10:45+00:00",
  "systems": [
   {
    "city": "AMHERST",
@@ -19,7 +19,7 @@
    "name": "AMHERST WATERWORKS",
    "pws_id": "75000948",
    "results": "PFAS detected below hazard index in one or more samples from the water system",
-   "sample_date": "2023-05-09",
+   "sample_date": "2026-11-17",
    "sample_status": "Sampled"
   },
   {

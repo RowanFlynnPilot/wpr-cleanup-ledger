@@ -1,6 +1,15 @@
 {
  "events": [
   {
+   "city": "GRESHAM",
+   "detected_at": "2026-12-02T08:10:45+00:00",
+   "event_type": "PFAS_RESULT_CHANGED",
+   "name": "GRESHAM WATERWORKS",
+   "new_results": "PFAS detected below hazard index in one or more samples from the water system",
+   "old_results": "PFAS not detected in any samples from the water system",
+   "pws_id": "45904540"
+  },
+  {
    "city": "BOWLER",
    "detected_at": "2026-10-22T15:31:13+00:00",
    "event_type": "PFAS_RESULT_CHANGED",
@@ -10,7 +19,7 @@
    "pws_id": "45904518"
   }
  ],
- "last_pfas_pull": "2026-11-26T19:45:41+00:00",
+ "last_pfas_pull": "2026-12-02T08:10:45+00:00",
  "systems": [
   {
    "city": "BIRNAMWOOD",
@@ -48,8 +57,8 @@
    "lon": -88.7869193344622,
    "name": "GRESHAM WATERWORKS",
    "pws_id": "45904540",
-   "results": "PFAS not detected in any samples from the water system",
-   "sample_date": "2023-05-23",
+   "results": "PFAS detected below hazard index in one or more samples from the water system",
+   "sample_date": "2026-11-18",
    "sample_status": "Sampled"
   },
   {
