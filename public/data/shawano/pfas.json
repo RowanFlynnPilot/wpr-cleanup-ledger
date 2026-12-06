@@ -19,7 +19,7 @@
    "pws_id": "45904518"
   }
  ],
- "last_pfas_pull": "2026-12-04T19:22:44+00:00",
+ "last_pfas_pull": "2026-12-06T18:50:35+00:00",
  "systems": [
   {
    "city": "BIRNAMWOOD",
@@ -88,7 +88,7 @@
    "name": "SHAWANO LK SAN DIST 1",
    "pws_id": "45904573",
    "results": "PFAS not detected in any samples from the water system",
-   "sample_date": "2026-11-18",
+   "sample_date": "2026-11-23",
    "sample_status": "Sampled"
   },
   {
