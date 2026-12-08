@@ -1,6 +1,33 @@
 {
  "events": [
   {
+   "address": "1430 Second St North",
+   "brrts": "0272522317",
+   "detected_at": "2026-12-08T22:01:50+00:00",
+   "event_type": "CO_APPLIED",
+   "layer_id": 105,
+   "muni": "Wisconsin Rapids",
+   "name": "RCH ENTERPRISES CVOC"
+  },
+  {
+   "address": "1430 Second St North",
+   "brrts": "0272522317",
+   "detected_at": "2026-12-08T22:01:50+00:00",
+   "event_type": "CASE_CLOSED",
+   "layer_id": 103,
+   "muni": "Wisconsin Rapids",
+   "name": "RCH ENTERPRISES CVOC"
+  },
+  {
+   "address": "1430 Second St North",
+   "brrts": "0272522317",
+   "detected_at": "2026-12-08T22:01:50+00:00",
+   "event_type": "NO_LONGER_OPEN",
+   "layer_id": 101,
+   "muni": "Wisconsin Rapids",
+   "name": "RCH ENTERPRISES CVOC"
+  },
+  {
    "address": "Ne Corner Of Cth F And Cth Hh",
    "brrts": "0372600286",
    "detected_at": "2026-11-24T20:47:48+00:00",
