@@ -10,7 +10,7 @@
    "pws_id": "74401151"
   }
  ],
- "last_pfas_pull": "2026-12-08T22:01:52+00:00",
+ "last_pfas_pull": "2026-12-10T06:41:19+00:00",
  "systems": [
   {
    "city": "LAKE TOMAHAWK",
@@ -39,7 +39,7 @@
    "name": "RHINELANDER WATER & WASTEWATER",
    "pws_id": "74401261",
    "results": "PFAS above the health advisory level in one or more samples from the system",
-   "sample_date": "2026-11-03",
+   "sample_date": "2026-12-02",
    "sample_status": "Sampled"
   },
   {
