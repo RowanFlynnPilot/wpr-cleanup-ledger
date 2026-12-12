@@ -1,6 +1,6 @@
 {
  "events": [],
- "last_pfas_pull": "2026-12-10T06:41:19+00:00",
+ "last_pfas_pull": "2026-12-12T08:39:10+00:00",
  "systems": [
   {
    "city": "ANTIGO",
@@ -9,7 +9,7 @@
    "name": "ANTIGO WATERWORKS",
    "pws_id": "73400866",
    "results": "PFAS detected below hazard index in one or more samples from the water system",
-   "sample_date": "2023-06-07",
+   "sample_date": "2026-12-03",
    "sample_status": "Sampled"
   },
   {
