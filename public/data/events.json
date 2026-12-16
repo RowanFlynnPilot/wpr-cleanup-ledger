@@ -1,6 +1,24 @@
 {
  "events": [
   {
+   "address": "601 S Center Ave",
+   "brrts": "0335599689",
+   "detected_at": "2026-12-16T20:00:20+00:00",
+   "event_type": "CASE_CLOSED",
+   "layer_id": 103,
+   "muni": "Merrill",
+   "name": "ASPIRUS MERRILL HOSPITAL"
+  },
+  {
+   "address": "601 S Center Ave",
+   "brrts": "0335599689",
+   "detected_at": "2026-12-16T20:00:20+00:00",
+   "event_type": "NO_LONGER_OPEN",
+   "layer_id": 101,
+   "muni": "Merrill",
+   "name": "ASPIRUS MERRILL HOSPITAL"
+  },
+  {
    "address": "1430 Second St North",
    "brrts": "0272522317",
    "detected_at": "2026-12-08T22:01:50+00:00",
