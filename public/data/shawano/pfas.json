@@ -1,6 +1,15 @@
 {
  "events": [
   {
+   "city": "TIGERTON",
+   "detected_at": "2026-12-16T07:56:39+00:00",
+   "event_type": "PFAS_RESULT_CHANGED",
+   "name": "TIGERTON WATERWORKS",
+   "new_results": "PFAS not detected in any samples from the water system",
+   "old_results": "PFAS detected below hazard index in one or more samples from the water system",
+   "pws_id": "45904628"
+  },
+  {
    "city": "GRESHAM",
    "detected_at": "2026-12-02T08:10:45+00:00",
    "event_type": "PFAS_RESULT_CHANGED",
@@ -19,7 +28,7 @@
    "pws_id": "45904518"
   }
  ],
- "last_pfas_pull": "2026-12-12T08:39:10+00:00",
+ "last_pfas_pull": "2026-12-16T07:56:39+00:00",
  "systems": [
   {
    "city": "BIRNAMWOOD",
@@ -97,8 +106,8 @@
    "lon": -89.05285045848844,
    "name": "TIGERTON WATERWORKS",
    "pws_id": "45904628",
-   "results": "PFAS detected below hazard index in one or more samples from the water system",
-   "sample_date": "2023-06-15",
+   "results": "PFAS not detected in any samples from the water system",
+   "sample_date": "2026-12-07",
    "sample_status": "Sampled"
   },
   {
