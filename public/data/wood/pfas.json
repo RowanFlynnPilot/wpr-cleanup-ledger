@@ -10,7 +10,7 @@
    "pws_id": "77201135"
   }
  ],
- "last_pfas_pull": "2026-12-16T07:56:39+00:00",
+ "last_pfas_pull": "2026-12-20T15:47:12+00:00",
  "systems": [
   {
    "city": "NEKOOSA",
@@ -29,7 +29,7 @@
    "name": "WIS RAPIDS WATER WORKS & LIGHTING COMM",
    "pws_id": "77201080",
    "results": "PFAS detected below hazard index in one or more samples from the water system",
-   "sample_date": "2026-09-14",
+   "sample_date": "2026-12-08",
    "sample_status": "Sampled"
   },
   {

@@ -19,7 +19,7 @@
    "pws_id": "73701496"
   }
  ],
- "last_pfas_pull": "2026-12-16T07:56:39+00:00",
+ "last_pfas_pull": "2026-12-20T15:47:12+00:00",
  "systems": [
   {
    "city": "WAUSAU",
@@ -168,7 +168,7 @@
    "name": "KRONENWETTER WATER & SEWER UTILITY",
    "pws_id": "73717006",
    "results": "PFAS detected below hazard index in one or more samples from the water system",
-   "sample_date": "2023-06-19",
+   "sample_date": "2026-12-08",
    "sample_status": "Sampled"
   },
   {
