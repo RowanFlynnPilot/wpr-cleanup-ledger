@@ -1,6 +1,15 @@
 {
  "events": [
   {
+   "city": "BIRNAMWOOD",
+   "detected_at": "2026-12-30T17:54:40+00:00",
+   "event_type": "PFAS_RESULT_CHANGED",
+   "name": "BIRNAMWOOD WATERWORKS",
+   "new_results": "PFAS not detected in any samples from the water system",
+   "old_results": "PFAS detected below hazard index in one or more samples from the water system",
+   "pws_id": "45904496"
+  },
+  {
    "city": "TIGERTON",
    "detected_at": "2026-12-16T07:56:39+00:00",
    "event_type": "PFAS_RESULT_CHANGED",
@@ -28,7 +37,7 @@
    "pws_id": "45904518"
   }
  ],
- "last_pfas_pull": "2026-12-20T15:47:12+00:00",
+ "last_pfas_pull": "2026-12-30T17:54:40+00:00",
  "systems": [
   {
    "city": "BIRNAMWOOD",
@@ -36,8 +45,8 @@
    "lon": -89.19427824426471,
    "name": "BIRNAMWOOD WATERWORKS",
    "pws_id": "45904496",
-   "results": "PFAS detected below hazard index in one or more samples from the water system",
-   "sample_date": "2023-06-06",
+   "results": "PFAS not detected in any samples from the water system",
+   "sample_date": "2026-12-21",
    "sample_status": "Sampled"
   },
   {
