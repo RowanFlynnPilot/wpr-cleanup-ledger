@@ -1,6 +1,6 @@
 {
  "events": [],
- "last_pfas_pull": "2026-12-30T17:54:40+00:00",
+ "last_pfas_pull": "2027-01-01T18:26:12+00:00",
  "systems": [
   {
    "city": "ANTIGO",
@@ -19,7 +19,7 @@
    "name": "ELCHO SANITARY DISTRICT 1",
    "pws_id": "73401174",
    "results": "PFAS not detected in any samples from the water system",
-   "sample_date": "2023-06-13",
+   "sample_date": "2026-12-23",
    "sample_status": "Sampled"
   },
   {
